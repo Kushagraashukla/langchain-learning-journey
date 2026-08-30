@@ -1,0 +1,16 @@
+output parsers are the langchain classes help to conver a raw llm response into a structured format like json csv or pydantic ensuring
+ consistency and validation there are two types of models one who have cappability to produce an structured output and one who can not so
+ output parsers are being utilized here that they can get a structured output even from the models which are incapable otherwise it doies 
+ not makes much sense
+
+ here we gonna learn about four types of parser
+ *string output
+ *JSON output
+ *Pydantic output
+ *Structured output
+
+ 1. String output parser
+ SO string parser just converts the raw response whuch is being recived from llm into the string which means it will exculde all kinds of
+ additional stuff like meta data number of tokens and much more and privide you woth the required string which is similar to result.content
+
+ reffer to strOutputParser.py
